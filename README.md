@@ -1,11 +1,19 @@
 # Simulasi Rumah Sakit
 
-Simulasi operasional dan alur pasien rumah sakit (RS Sehat Sentosa) berbasis kejadian diskret, dibuat sebagai satu file HTML.
+Simulasi operasional dan alur pasien rumah sakit fiktif (RS Sehat Sentosa) berbasis kejadian diskret dengan tampilan 3D, dibuat sebagai satu file HTML.
+
+> Semua parameter adalah asumsi, bukan data rumah sakit nyata.
 
 ## Cakupan
-- Alur pasien: pendaftaran, triase, poliklinik, IGD, laboratorium, radiologi, apotek, dan kasir
-- Analisis what-if untuk membandingkan skenario (misalnya jumlah dokter atau laju kedatangan)
-- Laporan hasil simulasi
+- Layanan: rawat jalan (poli pagi dan sore), IGD, dan rawat inap
+- Stasiun: pendaftaran, triase, poliklinik, IGD, laboratorium, apotek, kasir, dan tempat tidur rawat inap
+- Perbandingan skenario dengan Baseline (misalnya jumlah dokter atau jumlah kedatangan)
+- Laporan hasil simulasi dalam bentuk PDF
+
+Radiologi, ICU, dan kamar operasi tidak dimodelkan.
 
 ## Cara menjalankan
-Buka file `index.html` di browser. Tidak perlu instalasi.
+Unduh `index.html`, lalu buka di browser (Chrome atau Edge). Tidak perlu instalasi.
+
+## Dokumentasi
+[Hasil dan pengujian Baseline](docs/tahap-5-hasil-baseline.md)
